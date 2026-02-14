@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Business Sales Management Dashboard</title>
+</head>
+
+<body>
+    <header>
+        <h1>Sales Dashboard</h1>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Totales Sales</h3>
+            <p id="totalSales">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Totales Revenue</h3>
+            <p id="totalRevenue">$0</p>
+        </div>
+
+        <div class="card">
+            <h3>Today's Sales</h3>
+            <p id="todaySales">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Best Product</h3>
+            <p id="bestProduct"></p>
+        </div>
+    </section>
+
+    <section class="table-section">
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Quantily</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="salesTable">
+            </tbody>
+        </table>
+    </section>
+
+
+
+    <section class="form-section">
+        <h2>Add Sale</h2>
+        <form id="saleForm">
+            <input type="text" id="product" placeholder="Product name" required>
+            <input type="number" id="quantily" placeholder="Quantily" required>
+            <input type="number" id="price" placeholder="Price" required>
+            <button type="submit">Add Sale</button>
+        </form>
+    </section>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
